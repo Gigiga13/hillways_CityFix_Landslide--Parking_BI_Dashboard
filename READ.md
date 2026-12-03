@@ -2,7 +2,9 @@
 
 > **Data note:** All data in this project is **synthetic**, created for the CityFix Buildathon. Numbers are illustrative and do not represent real incidents or parking usage.
 
-Power BI dashboards for **Hillways**, our team's entry for the Tutedude Buildathon (CityFix). Hillways is a web platform for hillside road safety: citizens report accidents, travelers see affected roads, and a parking module shows the best times to park. This repo covers the **data analyst side**. [https://hillways-frontend-1x4yet5eb-abhimanyu-kaushiks-projects.vercel.app/]
+Power BI dashboards for **Hillways**, our team's entry for the Tutedude Buildathon (CityFix). Hillways is a web platform for hillside road safety: citizens report accidents, travelers see affected roads, and a parking module shows the best times to park. This repo covers the **data analyst side**. 
+Landing page: [https://hillways-frontend-1x4yet5eb-abhimanyu-kaushiks-projects.vercel.app/]
+Project Repository which includes analysis part : https://github.com/AbhimanyuKaushik/HillWays
 
 ## Dashboards
 
@@ -78,11 +80,33 @@ Occupancy (%) = (Occupied Spaces / Total Spaces) × 100
 - Occupancy calculations require occupied-space and total-capacity values.
 - The current prototype demonstrates analytical insights and does not represent live incident or parking data.
 
+---
+
+## 📁 Repository Structure
+
+```text
+hillways_CityFix_Landslide--Parking_BI_Dashboard/
+│
+├── Dashboard/
+│   └── Hillways Parking Dashboard.pbix
+│   └──Landslide overview.pbix
+│
+├── Screenshots/
+│   ├── Landslide.png
+│   ├── Parking.png
+│
+├── Screenshots/
+│   ├── dharamshala_parking_merged_2025_2026(ML).csv
+│   ├── landslide_modelling_dataset_12409(ML).csv
+│   ├── landslide_prepared.csv
+│   ├── lots.csv
+│   ├──parking_merged_clean.csv
+│
+└── README.md
+```
+
 ## Limitations
 Synthetic data; [land cover values are assumed]; static snapshot, no live feed.
-
-## How to open
-Install Power BI Desktop (free, Windows) and open a `.pbix` from `dashboards/`.
 
 ## Author
 Girija Gade · [LinkedIn](https://www.linkedin.com/in/girija-gade/) · [GitHub](https://github.com/Gigiga13)
