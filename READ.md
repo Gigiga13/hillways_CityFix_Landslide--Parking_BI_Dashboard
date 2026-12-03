@@ -7,14 +7,14 @@ Power BI dashboards for **Hillways**, our team's entry for the Tutedude Buildath
 ## Dashboards
 
 ### 1. Landslide Overview
-![Landslide overview]screenshot/Landslide Intelligence.png)
+![Landslide overview](Screenshots/Landslide.png)
 - 5,479 unique landslide records mapped by location
 - KPIs: steep-slope share (30° or steeper), average annual rainfall, average 1-day rain, near-urban share
 - Filters: elevation band, slope band, land cover, unique records only
 - Charts by elevation, slope, rainfall and land cover, plus a "densest zones" table on 0.25° grid cells
 
 ### 2. Parking Intelligence
-![Parking dashboard](screenshot/Parking intelligence.png)
+![Parking dashboard](Screenshots/Parking.png)
 - KPIs: total capacity, average free spaces, peak free %, nearly-full %
 - Filters: year, season, day of week
 - Free % at peak by tourist spot, and capacity vs average free spaces by lot
