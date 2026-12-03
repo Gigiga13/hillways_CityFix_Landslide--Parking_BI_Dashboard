@@ -24,7 +24,7 @@ Project Repository which includes analysis part : https://github.com/AbhimanyuKa
 ## How I built it
 1. Framed the questions: where do landslides cluster, and when is parking easy?
 2. Prepared the synthetic data using ChatGPT and Claude based on Dharamshala news updates and kept it labelled as synthetic.
-3. Cleaned and modelled it in Power Query (parking uses two tables, `Parking` and `lots`: [describe how they relate]).
+3. Cleaned and modelled it in Power Query (parking uses two tables, `Parking` and `lots`.
 4. Grouped continuous values into elevation, slope and rainfall bands, and wrote DAX measures for the KPIs.
 5. Designed the layout, theme and slicers, then tested every filter combination.
 
