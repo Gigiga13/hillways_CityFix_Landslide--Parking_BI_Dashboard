@@ -2,7 +2,7 @@
 
 > **Data note:** All data in this project is **synthetic**, created for the CityFix Buildathon. Numbers are illustrative and do not represent real incidents or parking usage.
 
-Power BI dashboards for **Hillways**, our team's entry for the Tutedude Buildathon (CityFix). Hillways is a web platform for hillside road safety: citizens report accidents, travelers see affected roads, and a parking module shows the best times to park. This repo covers the **data analyst side**. [Link to the team's main repo/website]
+Power BI dashboards for **Hillways**, our team's entry for the Tutedude Buildathon (CityFix). Hillways is a web platform for hillside road safety: citizens report accidents, travelers see affected roads, and a parking module shows the best times to park. This repo covers the **data analyst side**. [https://hillways-frontend-1x4yet5eb-abhimanyu-kaushiks-projects.vercel.app/]
 
 ## Dashboards
 
